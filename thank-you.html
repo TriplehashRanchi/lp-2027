@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One last step: book your call · TripleHash</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#08201c);--ice:light-dark(#efeae0,#0d2b26);--ink:light-dark(#0d2b26,#f4efe6);--soft:light-dark(#4f625c,#b7c7bf);--line:light-dark(#e0d8c8,#1f4a42);--card:light-dark(#ffffff,#123a33);--pink:#c8a45d;--on:#0d2b26;--acc:light-dark(#8a6a2c,#d9b977);--pinkd:#a8873f;--mint:light-dark(#2f7d5b,#7fc6a1)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--ice);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0;font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;letter-spacing:-.01em;line-height:1.12;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+[hidden]{display:none!important}
+svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.top{display:flex;align-items:center;justify-content:space-between;padding:12px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:9px;font:700 20px "Space Grotesk",sans-serif;letter-spacing:-.02em;text-decoration:none}
+.mark{width:32px;height:32px;border-radius:9px;background:var(--pink);color:var(--on);display:grid;place-items:center;font-size:17px}
+main{max-width:560px;margin:0 auto;padding:8px 16px 48px;display:grid;gap:16px}
+
+.hero{position:relative;overflow:hidden;text-align:center;padding:34px 22px 28px;border-radius:26px;color:#f4efe6;background:radial-gradient(120% 90% at 50% 0%,#1d5248,#0d2b26 55%,#08201c);box-shadow:0 30px 60px -30px rgba(8,32,28,.7)}
+.hero h1{font-size:clamp(30px,8vw,42px)}
+.hero>p{margin-top:12px;color:#d6dfd9;font-size:17px}
+.hero em{font-style:normal;color:#f1dca8;text-decoration:underline;text-decoration-color:#c8a45d;text-decoration-thickness:3px;text-underline-offset:6px}
+.paid{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:99px;background:rgba(127,198,161,.15);border:1px solid rgba(127,198,161,.4);color:#9fd9bb;font:600 13.5px Inter,sans-serif}
+.paid svg{width:16px;height:16px;stroke-width:3}
+.alert{width:72px;height:72px;margin:20px auto 16px;border-radius:50%;display:grid;place-items:center;background:var(--pink);color:#0d2b26;box-shadow:0 0 0 10px rgba(200,164,93,.18),0 0 0 22px rgba(200,164,93,.08)}
+.alert svg{width:36px;height:36px}
+.hero .btn{margin-top:22px}
+.hero .hnote{margin-top:12px;font-size:14px;color:#b7c7bf}
+.last{text-align:center}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px 20px;box-shadow:0 18px 40px -30px rgba(13,43,38,.45)}
+.tag{display:inline-flex;align-items:center;gap:6px;font:700 12px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);margin-bottom:8px}
+.card h2{font-size:24px}
+.card .sub{color:var(--soft);margin-top:6px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:58px;margin-top:18px;padding:0 22px;border:0;border-radius:16px;background:var(--pink);color:var(--on);font:700 18px/1 Inter,system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 0 var(--pinkd),0 14px 30px -12px rgba(200,164,93,.45);transition:transform .12s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--pinkd)}
+.btn:focus-visible{outline:3px solid #3b82f6;outline-offset:2px}
+
+.steps{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:0}
+.steps li{position:relative;display:grid;grid-template-columns:40px 1fr;gap:12px;padding-bottom:18px}
+.steps li:last-child{padding-bottom:0}
+.steps li::before{content:"";position:absolute;left:19px;top:40px;bottom:2px;width:2px;background:var(--line)}
+.steps li:last-child::before{display:none}
+.steps .n{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--ice);color:var(--acc);font:700 17px "Space Grotesk",sans-serif}
+.steps li:first-child .n{background:var(--pink);color:var(--on)}
+.steps b{display:block;font-size:16.5px}
+.steps span{display:block;color:var(--soft);font-size:15px;margin-top:2px}
+
+.qs{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px}
+.qs li{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border-radius:14px;background:var(--ice);font-weight:500;font-size:15.5px}
+.qs svg{width:20px;height:20px;margin-top:1px;color:var(--acc)}
+
+
+.foot{text-align:center;font-size:14px;color:var(--soft);padding-top:6px}
+.foot a{color:var(--acc);font-weight:600}
+
+@media(prefers-reduced-motion:no-preference){
+  .alert{animation:pop .6s cubic-bezier(.3,1.5,.5,1) both,ring 2.4s 1s ease-in-out infinite}
+  @keyframes ring{0%,100%{box-shadow:0 0 0 10px rgba(200,164,93,.18),0 0 0 22px rgba(200,164,93,.08)}50%{box-shadow:0 0 0 14px rgba(200,164,93,.28),0 0 0 30px rgba(200,164,93,.1)}}
+  .card{animation:up .6s cubic-bezier(.2,.7,.2,1) both}
+  .card:nth-of-type(2){animation-delay:.1s}.card:nth-of-type(3){animation-delay:.2s}.card:nth-of-type(4){animation-delay:.3s}
+  @keyframes pop{from{transform:scale(.3);opacity:0}}
+  @keyframes up{from{opacity:0;transform:translateY(24px)}}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ok" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></symbol>
+  <symbol id="q" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17h.01"></path></symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3L3 21z"></path></symbol>
+</svg>
+
+<header class="top">
+  <a class="logo" href="index.html"><span class="mark">#</span>TripleHash</a>
+</header>
+
+<main>
+  <section class="hero">
+    <span class="paid"><svg class="i"><use href="#ok"/></svg>Payment received</span>
+    <div class="alert"><svg class="i"><use href="#cal"/></svg></div>
+    <h1>Wait! Your call is <em>not booked</em> yet.</h1>
+    <p>One last step: pick a time for your 45-minute call. It takes 30 seconds.</p>
+    <a class="btn" data-book href="#" target="_blank" rel="noopener">Book my call time →</a>
+    <p class="hnote" data-bnote>Do it now, while this page is open.</p>
+  </section>
+
+  <section class="card">
+    <span class="tag">What happens next</span>
+    <h2>Your next 3 steps</h2>
+    <ol class="steps">
+      <li><span class="n">1</span><div><b>Book your time (do it now)</b><span>Your call is only booked once you pick a slot.</span></div></li>
+      <li><span class="n">2</span><div><b>Join the 45-minute call</b><span>From a quiet place, with your phone on silent. Hindi or English.</span></div></li>
+      <li><span class="n">3</span><div><b>Get your Fix Map on WhatsApp</b><span>Within 24 hours of the call. Your team can start the next morning.</span></div></li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <span class="tag">Optional · 2 minutes</span>
+    <h2>Think about these before the call</h2>
+    <p class="sub">Nothing to prepare or send. Just keep these in mind.</p>
+    <ul class="qs">
+      <li><svg class="i"><use href="#q"/></svg>What do people ask you for most, every day?</li>
+      <li><svg class="i"><use href="#q"/></svg>Where do new leads come from, and who replies to them?</li>
+      <li><svg class="i"><use href="#q"/></svg>If you took 7 days off, what would break first?</li>
+    </ul>
+  </section>
+
+  <section class="card last">
+    <h2>Haven't picked a time yet?</h2>
+    <p class="sub">Book now so you don't forget.</p>
+    <a class="btn" data-book href="#" target="_blank" rel="noopener">Book my call time →</a>
+  </section>
+
+  <p class="foot">Questions? <a href="#" id="waLink" target="_blank" rel="noopener">Message us on WhatsApp</a><span id="waNone">Reply to our WhatsApp message.</span><br>TripleHash · Business systems, built for you</p>
+</main>
+
+<script>
+{
+/* ---- Set these before going live ---- */
+const CONFIG = {
+  bookingUrl: '',       // Cal.com or Calendly link, e.g. https://cal.com/triplehash/45min
+  whatsappNumber: ''    // with country code, digits only, e.g. 919876543210
+};
+const $ = s => document.querySelector(s);
+const wa = CONFIG.whatsappNumber ? 'https://wa.me/' + CONFIG.whatsappNumber + '?text=' + encodeURIComponent('Hi, I just paid for the TripleHash 1-on-1 call. Please help me book a time.') : '';
+const books = document.querySelectorAll('[data-book]'), bnote = $('[data-bnote]');
+if (CONFIG.bookingUrl) {
+  books.forEach(b => b.href = CONFIG.bookingUrl);
+} else if (wa) {
+  /* no calendar yet: book the time on WhatsApp */
+  books.forEach(b => { b.href = wa; b.textContent = 'Book my time on WhatsApp →'; });
+} else {
+  books.forEach(b => b.hidden = true);
+  document.querySelector('.last').hidden = true;
+  bnote.textContent = 'We will message you on WhatsApp soon with time options. Please reply to book your slot.';
+}
+if (wa) { $('#waLink').href = wa; $('#waNone').hidden = true; } else { $('#waLink').hidden = true; }
+
+/* Meta Pixel: when this page is on your own domain with the Pixel installed, count the sale:
+   if (window.fbq) fbq('track', 'Purchase', { value: 199, currency: 'INR' }); */
+}
+</script>
+</body>
+</html>
