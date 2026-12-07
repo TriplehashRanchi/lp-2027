@@ -334,7 +334,7 @@ details p{padding:0 18px 18px;color:var(--soft)}
 .paybadges img{display:block;height:18px;width:auto}
 .paybadges .lg img[alt=RuPay]{height:15px}
 .paybadges .tx{font-size:12px;font-weight:700;color:var(--soft);padding:0 4px}
-.fine .rzp{height:15px;width:auto;display:inline-block;vertical-align:middle;background:#fff;border-radius:4px;padding:2px 4px;box-sizing:content-box}
+.fine .cf{height:15px;width:auto;display:inline-block;vertical-align:middle;background:#fff;border-radius:4px;padding:2px 4px;box-sizing:content-box}
 /* popups */
 .pop{position:fixed;inset:0;z-index:50;display:grid;place-items:end center;padding:12px;background:rgba(8,32,28,.6);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
 @media(min-width:600px){.pop{place-items:center}}
@@ -809,7 +809,7 @@ html.editing .copy[hidden]{display:block!important}
     <div class="side">
       <h2>You have two choices</h2>
       <p class="lead">Keep chasing everyone, every day, for another year. Or spend 45 minutes and get a clear plan to stop.</p>
-      <p class="lead">Pay <span class="np">₹199</span> on Razorpay. We message you on WhatsApp to pick your time.</p>
+      <p class="lead">Pay <span class="np">₹199</span> on Cashfree. We message you on WhatsApp to pick your time.</p>
       <div class="vstack">
         <div class="vh">Everything you get today</div>
         <div class="vr"><svg class="i"><use href="#clock"></use></svg><span>45-minute 1-on-1 call, only about your business</span><b>Worth ₹500</b></div>
@@ -846,7 +846,7 @@ html.editing .copy[hidden]{display:block!important}
         <span class="lg"><img src="logos/rupay.png" alt="RuPay" width="58" height="15"></span>
         <span class="tx">Cards · Net banking</span>
       </div>
-      <p class="fine"><svg class="i"><use href="#lock"></use></svg>Secure payment by <img class="rzp" src="logos/razorpay.svg" alt="Razorpay" width="72" height="15"></p>
+      <p class="fine"><svg class="i"><use href="#lock"></use></svg>Secure payment by <img class="cf" src="logos/cashfree.svg" alt="Cashfree" width="89" height="15"></p>
       <p class="fine" style="margin-top:4px">100% refund if not useful</p>
   </div>
 </div></section>
@@ -1066,8 +1066,8 @@ html.editing .copy[hidden]{display:block!important}
 
 /* ---- Set these before going live ---- */
 const CONFIG = {
-  paymentUrl: '',      // Razorpay payment link for ₹199, e.g. https://rzp.io/l/xxxx
-  fullPriceUrl: '',    // Razorpay payment link for ₹999, used once the 30-minute offer ends
+  paymentUrl: '',      // Cashfree payment link for ₹199, e.g. https://payments.cashfree.com/links/xxxx
+  fullPriceUrl: '',    // Cashfree payment link for ₹999, used once the 30-minute offer ends
   offerMinutes: 30
 };
 const $ = s => document.querySelector(s);
