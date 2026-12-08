@@ -70,6 +70,28 @@ main{max-width:560px;margin:0 auto;padding:8px 16px 48px;display:grid;gap:16px}
   @keyframes pop{from{transform:scale(.3);opacity:0}}
   @keyframes up{from{opacity:0;transform:translateY(24px)}}
 }
+
+/* polish */
+main{max-width:880px;gap:18px}
+.hero{padding:40px 22px 30px}
+.hero>*{max-width:520px;margin-left:auto;margin-right:auto}
+.hero>.paid{display:flex;width:max-content;margin-bottom:14px}
+.alert{margin:6px auto 30px;background:#7fc6a1;box-shadow:0 0 0 10px rgba(127,198,161,.18),0 0 0 22px rgba(127,198,161,.08)}
+.alert svg{stroke-width:3}
+.track{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);margin-top:26px;margin-bottom:0;padding:0;font-size:13.5px;font-weight:600;color:#b7c7bf}
+.track li{position:relative;display:grid;justify-items:center;gap:8px}
+.track li+li::before{content:"";position:absolute;top:15px;right:calc(50% + 22px);width:calc(100% - 44px);height:2px;background:rgba(244,239,230,.18)}
+.track li.done+li::before{background:#7fc6a1}
+.track i{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-style:normal;border:2px solid rgba(244,239,230,.25)}
+.track i svg{width:16px;height:16px;stroke-width:3}
+.track .done i{background:#7fc6a1;border-color:#7fc6a1;color:#0d2b26}
+.track .now{color:#f1dca8}
+.track .now i{background:var(--pink);border-color:var(--pink);color:#0d2b26}
+.hero>.btn{display:flex;max-width:420px}
+.pair{display:grid;gap:18px}
+@media(min-width:760px){.pair{grid-template-columns:1fr 1fr}}
+.last .btn{max-width:420px;margin-left:auto;margin-right:auto}
+@media(prefers-reduced-motion:no-preference){.alert{animation:pop .6s cubic-bezier(.3,1.5,.5,1) both}}
 </style>
 <!-- Meta Pixel Code -->
 <script>
@@ -97,14 +119,20 @@ fbq('track', 'PageView');
 
 <main>
   <section class="hero">
-    <span class="paid"><svg class="i"><use href="#ok"/></svg>Payment received</span>
-    <div class="alert"><svg class="i"><use href="#cal"/></svg></div>
-    <h1>Wait! Your call is <em>not booked</em> yet.</h1>
-    <p>One last step: pick a time for your 45-minute call. It takes 30 seconds.</p>
+    <div class="alert"><svg class="i"><use href="#ok"/></svg></div>
+    <span class="paid">Payment received · ₹199</span>
+    <h1>Thank you! Now <em>pick your time</em>.</h1>
+    <p>Your 45-minute call is booked only after you choose a slot. It takes 30 seconds.</p>
+    <ol class="track" aria-label="Your progress">
+      <li class="done"><i><svg class="i"><use href="#ok"/></svg></i>Paid</li>
+      <li class="now" aria-current="step"><i>2</i>Pick time</li>
+      <li><i>3</i>Your call</li>
+    </ol>
     <a class="btn" data-book href="#" target="_blank" rel="noopener">Book my call time →</a>
     <p class="hnote" data-bnote>Do it now, while this page is open.</p>
   </section>
 
+  <div class="pair">
   <section class="card">
     <span class="tag">What happens next</span>
     <h2>Your next 3 steps</h2>
@@ -125,6 +153,7 @@ fbq('track', 'PageView');
       <li><svg class="i"><use href="#q"/></svg>If you took 7 days off, what would break first?</li>
     </ul>
   </section>
+  </div>
 
   <section class="card last">
     <h2>Haven't picked a time yet?</h2>
