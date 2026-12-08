@@ -327,7 +327,6 @@ details p{padding:0 18px 18px;color:var(--soft)}
 .vt s{text-decoration-thickness:2px}
 .vt.big{color:#f4efe6;font-size:17px;padding-top:6px}
 .vt.big b{font:700 34px/1 "Space Grotesk",sans-serif;color:#d9b977}
-.expired .vt:not(.big){display:none}
 /* payment badges */
 .paybadges{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;margin-top:14px}
 .paybadges .lg{display:inline-flex;align-items:center;justify-content:center;height:34px;padding:0 10px;border-radius:9px;background:#fff;border:1.5px solid #e0d8c8}
@@ -360,8 +359,6 @@ details p{padding:0 18px 18px;color:var(--soft)}
 .was{text-decoration:line-through;text-decoration-thickness:2px;opacity:.6;font-weight:600;font-size:.7em;margin-left:4px}
 .ann .was{font-size:1em;margin:0 2px}
 .tm{font-variant-numeric:tabular-nums;white-space:nowrap}
-.ann .exp,.expired .live,.expired .was{display:none!important}
-.expired .ann .exp{display:inline!important}
 .tag.off{background:var(--pink);color:var(--on);border-color:var(--pink)}
 .for{display:flex;gap:8px;align-items:center;margin-top:14px;font-weight:700;font-size:15px}
 .for svg{color:var(--mint)}
@@ -515,10 +512,10 @@ fbq('track', 'PageView');
   <symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></symbol>
 </svg>
 
-<div class="ann"><span class="live">Offer price <s class="was">₹999</s> <b>₹199</b> ends in <b class="tm">30:00</b> · 100% refund if it doesn't help</span><span class="exp">Only a few calls each week · 100% refund if it doesn't help</span></div>
+<div class="ann"><span>Offer price <s class="was">₹999</s> <b>₹199</b> · 100% refund if it doesn't help</span></div>
 <header class="top">
   <a class="logo" href="#top"><span class="mark">#</span>TripleHash</a>
-  <a class="pill" href="#book">Book · <span class="np">₹199</span></a>
+  <a class="pill" href="https://payments.cashfree.com/forms/consultwithtriplehash" data-paylink>Book · <span class="np">₹199</span></a>
 </header>
 
 <main id="top">
@@ -538,7 +535,7 @@ fbq('track', 'PageView');
       </button>
       <div class="vend" id="vend" hidden="">
         <p>Ready to fix it?</p>
-        <a class="btn" href="#book">Get my Fix Map for <span class="np">₹199</span> →</a>
+        <a class="btn" href="https://payments.cashfree.com/forms/consultwithtriplehash" data-paylink>Get my Fix Map for <span class="np">₹199</span> →</a>
         <button class="again" id="vrep" type="button">Watch again</button>
       </div>
       </div>
@@ -546,9 +543,8 @@ fbq('track', 'PageView');
     <div class="h-bot">
       <div class="price">
         <span class="tag hot"><span class="np">₹199</span> <s class="was">₹999</s></span><span class="tag off live">80% off</span>
-        <span class="tag tmr live" aria-live="off"><svg class="i"><use href="#clock"></use></svg>Ends in <b class="tm">30:00</b></span>
       </div>
-      <a class="btn" href="#book" id="heroCta">Get my Fix Map for <span class="np">₹199</span> →</a>
+      <a class="btn" href="https://payments.cashfree.com/forms/consultwithtriplehash" data-paylink id="heroCta">Get my Fix Map for <span class="np">₹199</span> →</a>
       <div class="under"><span><svg class="i"><use href="#ok"></use></svg>100% refund if not useful</span><span><svg class="i"><use href="#ok"></use></svg>Hindi or English</span><span><svg class="i"><use href="#ok"></use></svg>No tech skills needed</span></div>
       <p class="for"><svg class="i"><use href="#ok"></use></svg>Only for business owners with a team of 5 to 200 people</p>
     </div>
@@ -628,7 +624,7 @@ fbq('track', 'PageView');
         <div class="n" id="gn">0<small>/7</small></div>
         <div class="dots" id="dots"></div>
         <div class="gmsg"><svg class="i"><use href="#bolt"></use></svg><p id="gmsg">Tick the boxes on this page to see your score.</p></div>
-        <a class="btn full" href="#book" id="gcta">Get my Fix Map for <span class="np">₹199</span> →</a>
+        <a class="btn full" href="https://payments.cashfree.com/forms/consultwithtriplehash" data-paylink id="gcta">Get my Fix Map for <span class="np">₹199</span> →</a>
       </div>
     </div>
     <div class="checks" id="checks">
@@ -677,7 +673,7 @@ fbq('track', 'PageView');
           <div class="roi"><span>Call pays back</span><b id="tRoi"></b></div>
         </div>
         <div class="yr"><div class="yh"><span>If nothing changes for 12 months</span><b id="yTot"></b></div><div class="ybars" id="ybars"></div><div class="yx"><span>Month 1</span><span>Month 12</span></div></div>
-        <a class="btn full" href="#book" style="margin-top:20px">Get my Fix Map for <span class="np">₹199</span> →</a>
+        <a class="btn full" href="https://payments.cashfree.com/forms/consultwithtriplehash" data-paylink style="margin-top:20px">Get my Fix Map for <span class="np">₹199</span> →</a>
       </div>
     </div>
   </div>
@@ -692,7 +688,7 @@ fbq('track', 'PageView');
       <div class="step"><span class="ic"><svg class="i"><use href="#map"></use></svg></span><span class="t">Minutes 15–35</span><h3>We find what is stuck</h3><p>We mark every spot where work stops until you step in.</p><div class="tbar"><i class="on" style="flex:35"></i><i style="flex:10"></i></div></div>
       <div class="step"><span class="ic"><svg class="i"><use href="#list"></use></svg></span><span class="t">Minutes 35–45</span><h3>You get a clear plan</h3><p>The 3 things to fix first, in order. Many fixes use the WhatsApp and Excel you already have.</p><div class="tbar"><i class="on" style="flex:1"></i></div></div>
     </div>
-    <div class="cta"><a class="btn" href="#book">Get my Fix Map for <span class="np">₹199</span> →</a><div class="under"><span><svg class="i"><use href="#ok"></use></svg><span class="np">₹199</span> · you pick the time</span></div></div>
+    <div class="cta"><a class="btn" href="https://payments.cashfree.com/forms/consultwithtriplehash" data-paylink>Get my Fix Map for <span class="np">₹199</span> →</a><div class="under"><span><svg class="i"><use href="#ok"></use></svg><span class="np">₹199</span> · you pick the time</span></div></div>
   </div>
 </section>
 
@@ -766,7 +762,7 @@ fbq('track', 'PageView');
       <div class="col"><h3>Software seller</h3><ul><li><svg class="i x"><use href="#no"></use></svg>Starts with their product</li><li><svg class="i x"><use href="#no"></use></svg>Team often stops using it</li><li><svg class="i x"><use href="#no"></use></svg>You may get locked in</li></ul></div>
       <div class="col us"><span class="badge"><svg class="i"><use href="#ok"></use></svg>Best choice</span><div class="uh"><span class="mark">#</span><div><h3>TripleHash</h3><small>Built for you</small></div></div><ul><li><svg class="i y"><use href="#ok"></use></svg>Starts with how you work</li><li><svg class="i y"><use href="#ok"></use></svg>We train your team</li><li><svg class="i y"><use href="#ok"></use></svg>You own everything</li><li><svg class="i y"><use href="#ok"></use></svg>Help after it goes live</li></ul>
         <div class="perks"><span><svg class="i"><use href="#clock"></use></svg>Plan in 24 hours</span><span><svg class="i"><use href="#shield"></use></svg>Refund promise</span></div>
-        <a class="btn full" href="#book">Get my Fix Map for <span class="np">₹199</span> →</a></div>
+        <a class="btn full" href="https://payments.cashfree.com/forms/consultwithtriplehash" data-paylink>Get my Fix Map for <span class="np">₹199</span> →</a></div>
     </div>
   </div>
 </section>
@@ -835,7 +831,6 @@ fbq('track', 'PageView');
     </div>
     <div class="paycard">
       <div class="ph"><span>1-on-1 Systems Call</span><span class="amt"><s class="was">₹999</s><b class="np">₹199</b></span></div>
-      <div class="hold live"><svg class="i"><use href="#clock"></use></svg>We hold this price for you for <b class="tm">30:00</b></div>
       <ol class="next">
         <li><b>Pay <span class="np">₹199</span></b><span>UPI, card or net banking</span></li>
         <li><b>We WhatsApp you</b><span>Pick a time that suits you</span></li>
@@ -893,7 +888,7 @@ fbq('track', 'PageView');
   <div data-l="Pay button · no payment link yet"><p data-c="pay-nolink">Payment link not connected yet. (Set it in CONFIG in the page script.)</p></div>
 </div>
 
-<div class="sticky" id="sticky"><span class="sl"><svg class="i"><use href="#cal"></use></svg></span><div class="tx"><div class="pr"><b class="np">₹199</b><s class="was">₹999</s><i class="live">ends <span class="tm">30:00</span></i></div><small id="smsg">45-min 1-on-1 · 100% refund</small></div><a class="btn" href="#book">Get Fix Map →</a></div>
+<div class="sticky" id="sticky"><span class="sl"><svg class="i"><use href="#cal"></use></svg></span><div class="tx"><div class="pr"><b class="np">₹199</b><s class="was">₹999</s></div><small id="smsg">45-min 1-on-1 · 100% refund</small></div><a class="btn" href="https://payments.cashfree.com/forms/consultwithtriplehash" data-paylink>Get Fix Map →</a></div>
 
 <div class="pop" id="pop50" data-ed="Popup · shows at half-way scroll" role="dialog" aria-modal="true" aria-labelledby="p50t" hidden="">
   <div class="pcard">
@@ -908,7 +903,7 @@ fbq('track', 'PageView');
     </div>
     <div class="pans" id="pans" hidden="">
       <p id="pansT"></p>
-      <a class="btn full" href="#book" data-go="">Get my Fix Map for <span class="np">₹199</span> →</a>
+      <a class="btn full" href="https://payments.cashfree.com/forms/consultwithtriplehash" data-paylink data-go="">Get my Fix Map for <span class="np">₹199</span> →</a>
     </div>
     <button type="button" class="plater" data-close="">Keep reading</button>
   </div>
@@ -917,14 +912,14 @@ fbq('track', 'PageView');
 <div class="pop" id="popx" data-ed="Popup · shows when leaving" role="dialog" aria-modal="true" aria-labelledby="pxt" hidden="">
   <div class="pcard">
     <button type="button" class="pclose" data-close="" aria-label="Close"><svg class="i"><use href="#x"></use></svg></button>
-    <span class="ptag live">Your ₹199 price ends in <b class="tm">30:00</b></span>
+    <span class="ptag">Offer price <s class="was">₹999</s> ₹199</span>
     <h3 id="pxt">Before you go: one call could give you your evenings back.</h3>
     <ul class="pl">
       <li><svg class="i"><use href="#ok"></use></svg>45 minutes, only about your business</li>
       <li><svg class="i"><use href="#ok"></use></svg>Written plan on WhatsApp in 24 hours</li>
       <li><svg class="i"><use href="#ok"></use></svg>100% refund if it's not useful</li>
     </ul>
-    <a class="btn full" href="#book" data-go="">Yes, get my Fix Map for <span class="np">₹199</span> →</a>
+    <a class="btn full" href="https://payments.cashfree.com/forms/consultwithtriplehash" data-paylink data-go="">Yes, get my Fix Map for <span class="np">₹199</span> →</a>
     <button type="button" class="plater" data-close="">No thanks</button>
   </div>
 </div>
@@ -1078,8 +1073,6 @@ fbq('track', 'PageView');
 /* ---- Set these before going live ---- */
 const CONFIG = {
   paymentUrl: 'https://payments.cashfree.com/forms/consultwithtriplehash',      // Cashfree form for ₹199
-  fullPriceUrl: '',    // Cashfree payment link for ₹999, used once the 30-minute offer ends
-  offerMinutes: 30
 };
 const $ = s => document.querySelector(s);
 const inr = n => '₹' + Math.round(n).toLocaleString('en-IN');
@@ -1125,26 +1118,7 @@ const calc = () => {
 ['#l1', '#l2', '#l3'].forEach(id => $(id).addEventListener('input', calc));
 calc();
 
-/* offer timer: a real per-visitor window; when it ends the price really goes to ₹999 */
-const KEY = 'th-offer-ends';
-let ends = 0;
-try { ends = +store.getItem(KEY) || 0; } catch (e) {}
-if (!ends) { ends = Date.now() + CONFIG.offerMinutes * 60000; try { store.setItem(KEY, String(ends)); } catch (e) {} }
-var expired = false;
-function price() { return expired ? 999 : 199; }
-const tick = () => {
-  const left = Math.max(0, ends - Date.now());
-  const t = String(Math.floor(left / 60000)).padStart(2, '0') + ':' + String(Math.floor(left / 1000) % 60).padStart(2, '0');
-  document.querySelectorAll('.tm').forEach(el => el.textContent = t);
-  if (!left && !expired) {
-    expired = true;
-    document.documentElement.classList.add('expired');
-    document.querySelectorAll('.np').forEach(el => el.textContent = '₹999');
-    calc();
-  }
-  if (!expired) setTimeout(tick, 1000 - (Date.now() % 1000));
-};
-tick();
+function price() { return 199; }
 
 /* qualifier + payment button */
 const pay = $('#pay'), payNote = $('#payNote');
@@ -1153,7 +1127,7 @@ const ok = () => qs.every(q => q.checked);
 $('#qual').addEventListener('change', () => { pay.setAttribute('aria-disabled', String(!ok())); if (ok()) payNote.textContent = ''; });
 pay.addEventListener('click', e => {
   if (!ok()) { e.preventDefault(); payNote.textContent = C('pay-tick'); qs.find(q => !q.checked).focus(); return; }
-  const url = expired ? CONFIG.fullPriceUrl : CONFIG.paymentUrl;
+  const url = CONFIG.paymentUrl;
   if (url) pay.href = url;
   else { e.preventDefault(); payNote.textContent = C('pay-nolink'); }
 });
@@ -1222,7 +1196,7 @@ const was = k => shown.has(k) || (() => { try { return ss && ss.getItem(k) === '
 const mark = k => { shown.add(k); try { ss && ss.setItem(k, '1'); } catch (e) {} };
 let openPop = null, lastFocus = null, lastClose = 0, jumpAt = 0;
 /* a tap on any Book button scrolls past 50%: never pop up on someone already heading to pay */
-document.addEventListener('click', e => { if (e.target.closest('a[href="#book"]')) jumpAt = Date.now(); });
+document.addEventListener('click', e => { if (e.target.closest('a[data-paylink]')) jumpAt = Date.now(); });
 const bookVisible = () => { const r = $('#book').getBoundingClientRect(); return r.top < innerHeight && r.bottom > 0; };
 const showPop = (id, key) => {
   if ((window.__thEditing && window.__thEditing()) || openPop || was(key) || bookVisible() || Date.now() - lastClose < 15000 || Date.now() - jumpAt < 4000) return;
